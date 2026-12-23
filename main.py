@@ -10,7 +10,7 @@ the output root itself is never chmodded.
 import os
 
 ENTRY = """Sandalwood, Iris and Leather at the Kitchen Table (100 g)
-A beginner perfume inspired by Santal 33. Weigh: perfumer's alcohol 79.5 g, dipropylene glycol 1.5 g, sandalwood accord 7.0 g, cedarwood oil 3.0 g, ambroxan 2.5 g, iris accord 2.0 g, leather accord 1.3 g, cardamom oil 1.2 g, violet accord 1.0 g, papyrus accord 1.0 g. Total: 100.0 g.
+A beginner perfume inspired by Santal 33. Check each material's supplier IFRA limit before weighing. Weigh: perfumer's alcohol 79.5 g, dipropylene glycol 1.5 g, sandalwood accord 7.0 g, cedarwood oil 3.0 g, ambroxan 2.5 g, iris accord 2.0 g, leather accord 1.3 g, cardamom oil 1.2 g, violet accord 1.0 g, papyrus accord 1.0 g. Total: 100.0 g.
 1. Stir the ambroxan into the glycol with a splash of alcohol in a warm water bath until clear; never use a flame.
 2. Add sandalwood, cedar, leather and papyrus; stir for 1 minute.
 3. Add iris and violet, then the cardamom last; stir again.
